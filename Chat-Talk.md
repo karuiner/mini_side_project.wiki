@@ -5,7 +5,9 @@
 React, typescript, typeorm, socket.io, express, mysql, styled-components, axios
 
 # wire-frame
+![](https://github.com/karuiner/mini_side_project/blob/master/chat-talk/version-01/etc/wrie_frame.png)
 
 # db schema
+![](https://github.com/karuiner/mini_side_project/blob/master/chat-talk/version-01/etc/chat-talk.png)
 
 # [API document](https://app.gitbook.com/s/xjfKO7JiAl2lJkpH6qPD/chat-talk/api-document)
